@@ -1,0 +1,138 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: solid;
+  border-radius: 1rem;
+  border-color: rgb(177, 158, 229);
+}
+
+p {
+  font-size: 1.2rem;
+  margin-block: 0.8rem;
+}
+
+main {
+  padding: 10px;
+}
+
+.pink {
+  background-color: rgb(240, 240, 251);
+}
+.palevioletred {
+  background-color: rgb(251, 247, 253);
+}
+.idk {
+  margin-block: 0.1rem;
+}
+
+@font-face {
+  font-family: "dm_serif_textitalic";
+  src: url("dmseriftext-italic-webfont.woff2") format("woff2"),
+    url("dmseriftext-italic-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "dm_serif_textregular";
+  src: url("dmseriftext-regular-webfont.woff2") format("woff2"),
+    url("dmseriftext-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+p {
+  font-family: "dm_serif_textitalic";
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1 {
+  font-family: fantasy;
+  font-weight: normal;
+  font-style: normal;
+}
+h2 {
+  font-family: fantasy;
+  font-weight: 50;
+  font-style: italic;
+}
+
+a {
+  text-decoration: none; /* fjerner understregning */
+  color: inherit; /* arver farven fra forældre-elementet */
+}
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #ebf1fe;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  color: rgb(232, 186, 243);
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #333333;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ceaef4; /* blå knap */
+  color: rgb(55, 43, 164);
+  text-decoration: none; /* fjern underline */
+  border-radius: 5px; /* rundede hjørner */
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #b2c4fd; /* mørkere blå ved hover */
+}
+
+.menu a:hover {
+  color: #c07ae1;
+  background-color: rgb(241, 224, 249);
+  border-radius: 7.5px;
+}
+
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+}
